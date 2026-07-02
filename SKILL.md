@@ -11,16 +11,11 @@ Run the bundled analyzer before inspecting FIT messages manually. It uses Garmin
 
 ## Workflow
 
-1. Confirm `garmin-fit-sdk` is available in the selected Python runtime:
+1. Install the complete runtime requirements, then confirm the FIT SDK is available:
 
 ```powershell
+python -m pip install -r requirements.txt
 python -c "import garmin_fit_sdk"
-```
-
-Install only when missing:
-
-```powershell
-python -m pip install garmin-fit-sdk
 ```
 
 2. Run the analyzer on files, directories, or glob patterns:
@@ -61,4 +56,3 @@ On Windows, offline OneDrive placeholders return `offline_placeholder` without o
 - Garmin FIT documentation: https://developer.garmin.com/fit/
 - Garmin official Python SDK: https://github.com/garmin/fit-python-sdk
 - Microsoft placeholder hydration: https://learn.microsoft.com/windows/win32/api/cfapi/nf-cfapi-cfhydrateplaceholder
-
