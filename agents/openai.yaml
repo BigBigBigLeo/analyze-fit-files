@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analyze FIT Files"
+  short_description: "Decode and reconcile FIT fitness files"
+  default_prompt: "Use $analyze-fit-files to analyze these FIT files and reconcile duplicates or overlaps."
